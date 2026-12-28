@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>برغي | Borghi — كل ما تحتاجه سيارتك في البحرين</title>
+<meta name="description" content="برغي | Borghi — منصة بحرينية تجمع كل ما تحتاجه سيارتك في مكان واحد: كراجات، تشليح، قطع غيار، معارض سيارات، سطحات، دليل تأمين ووكالات. Everything your car needs in Bahrain: garages, scrap yards, auto parts, showrooms, tow trucks, insurance and dealerships.">
+<link rel="canonical" href="https://borghi.bh/">
+<meta name="theme-color" content="#14161a">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="برغي | Borghi">
+<meta property="og:title" content="برغي | Borghi — كل ما تحتاجه سيارتك.. موجود عندنا">
+<meta property="og:description" content="منصة بحرينية تجمع كل خدمات السيارات في مكان واحد: كراجات، تشليح، قطع، معارض، سطحات، تأمين ووكالات. Everything your car needs in Bahrain, in one place.">
+<meta property="og:url" content="https://borghi.bh/">
+<meta property="og:image" content="https://borghi.bh/banner.jpg">
+<meta property="og:locale" content="ar_BH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برغي | Borghi — كل ما تحتاجه سيارتك.. موجود عندنا">
+<meta name="twitter:description" content="منصة بحرينية تجمع كل خدمات السيارات في مكان واحد. Everything your car needs in Bahrain, in one place.">
+<meta name="twitter:image" content="https://borghi.bh/banner.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn" id="drawerBtn" aria-label="القائمة"><span class="ic"><img src="icons/menu.png" alt=""></span></button>
+  <div class="brand">
+    <img src="icon.png" alt="برغي" class="brand-icon">
+    <div class="brand-text">
+      <div class="brand-name">برغي <span class="brand-en">| Borghi</span></div>
+      <div class="brand-tag" id="brandTag">كل ما تحتاجه سيارتك.. موجود عندنا</div>
+    </div>
+  </div>
+  <button class="icon-btn" id="searchBtn" aria-label="بحث"><span class="ic"><img src="icons/search.png" alt=""></span></button>
+  <button class="icon-btn lang-btn" id="langBtn" aria-label="Language">EN</button>
+</header>
+
+<div class="searchbar hidden" id="searchbar">
+  <input id="searchInput" type="search" placeholder="ابحث عن قطعة، كراج، خدمة…">
+  <button id="searchGo">بحث</button>
+</div>
+
+<main id="view"></main>
+
+<nav class="bottomnav">
+  <button data-nav="feed" class="active"><span class="ic"><img src="icons/feed.png" alt=""></span><span class="nav-label">الموجز</span></button>
+  <button data-nav="garages"><span class="ic"><img src="icons/garages.png" alt=""></span><span class="nav-label">الكراجات</span></button>
+  <button data-nav="scrap"><span class="ic"><img src="icons/scrap.png" alt=""></span><span class="nav-label">التشليح</span></button>
+  <button data-nav="more"><span class="ic"><img src="icons/more.png" alt=""></span><span class="nav-label">المزيد</span></button>
+</nav>
+
+<aside class="drawer hidden" id="drawer">
+  <div class="drawer-head">
+    <img src="icon.png" alt="" class="brand-icon">
+    <div>
+      <div class="brand-name">برغي | Borghi</div>
+      <div class="brand-tag" id="drawerTag">منصة السيارات في البحرين</div>
+    </div>
+    <button class="icon-btn" id="drawerClose"><span class="ic"><img src="icons/close.png" alt=""></span></button>
+  </div>
+  <nav id="drawerNav"></nav>
+  <div class="drawer-foot" id="drawerFoot">الدفع مباشرة لكل نشاط: بنفت بي / تحويل بنكي / كاش / POS</div>
+</aside>
+<div class="scrim hidden" id="scrim"></div>
+
+<div class="sheet hidden" id="sheet"><div class="sheet-card" id="sheetCard"></div></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

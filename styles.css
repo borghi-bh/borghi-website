@@ -1,0 +1,222 @@
+:root{
+  --bg:#14161a; --bg2:#1c1f24; --card:#22262d; --line:#333842;
+  --text:#f2f3f5; --muted:#a7adb8; --accent:#ff7a1a; --accent2:#ffb347;
+  --green:#25d366; --radius:14px;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"Segoe UI",Tahoma,Arial,sans-serif;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+a{color:var(--accent2)}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;
+  background:linear-gradient(180deg,#191c20,#14161a);border-bottom:1px solid var(--line);
+  padding:10px 12px}
+.brand{display:flex;align-items:center;gap:10px;flex:1}
+.brand-icon{width:42px;height:42px;border-radius:10px;object-fit:cover}
+.brand-name{font-weight:800;font-size:19px}
+.brand-en{color:var(--accent);font-size:14px}
+.brand-tag{color:var(--muted);font-size:12px}
+.icon-btn{background:var(--card);border:1px solid var(--line);color:var(--text);
+  width:40px;height:40px;border-radius:10px;font-size:18px;cursor:pointer}
+.searchbar{display:flex;gap:8px;padding:10px 12px;background:var(--bg2);border-bottom:1px solid var(--line)}
+.searchbar input{flex:1;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  color:var(--text);padding:10px;font-size:15px}
+.searchbar button{background:var(--accent);border:0;color:#14161a;font-weight:700;border-radius:10px;padding:0 18px;cursor:pointer}
+.hidden{display:none!important}
+main{padding:12px;max-width:720px;margin:0 auto}
+.bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;background:#191c20;
+  border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.bottomnav button{flex:1;background:none;border:0;color:var(--muted);padding:8px 0 10px;
+  font-size:12px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+.bottomnav button span{font-size:20px}
+.bottomnav button.active{color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:17px}
+.muted{color:var(--muted);font-size:13px}
+.chip{display:inline-block;background:var(--bg2);border:1px solid var(--line);color:var(--text);
+  border-radius:999px;padding:5px 12px;font-size:12.5px;margin:2px}
+.badge-verified{display:inline-block;background:rgba(255,122,26,.15);color:var(--accent2);
+  border:1px solid var(--accent);border-radius:999px;padding:2px 9px;font-size:11.5px;font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:10px;padding:10px 16px;
+  font-size:14.5px;font-weight:700;cursor:pointer;text-decoration:none}
+.btn-accent{background:var(--accent);color:#14161a}
+.btn-wa{background:var(--green);color:#0b2e1a}
+.btn-ghost{background:var(--bg2);color:var(--text);border:1px solid var(--line)}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.list-item{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:13px;margin-bottom:10px;cursor:pointer;text-align:start;width:100%;color:var(--text)}
+.list-item .grow{flex:1}
+.list-item .t{font-weight:700;font-size:15.5px}
+.list-item .s{color:var(--muted);font-size:12.5px}
+.count-badge{background:var(--bg2);border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:2px 10px;font-size:12px}
+.section-title{font-size:18px;font-weight:800;margin:14px 2px 10px}
+.empty{background:var(--bg2);border:1px dashed var(--line);border-radius:var(--radius);
+  padding:18px;text-align:center;color:var(--muted);font-size:14px;margin-bottom:12px}
+.feed-head{display:flex;gap:12px;align-items:center}
+.feed-head img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--accent)}
+.feed-body{margin-top:10px;font-size:14.5px;line-height:1.7}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.kv:last-child{border-bottom:0}
+.kv b{color:var(--muted);font-weight:600}
+.drawer{position:fixed;top:0;bottom:0;right:0;width:300px;max-width:86vw;z-index:50;background:#191c20;
+  border-left:1px solid var(--line);padding:14px;overflow-y:auto}
+.drawer-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.drawer-head .brand-icon{width:38px;height:38px}
+.drawer nav button{display:flex;justify-content:space-between;align-items:center;width:100%;
+  background:none;border:0;border-bottom:1px solid var(--line);color:var(--text);
+  padding:13px 4px;font-size:15px;cursor:pointer;text-align:start}
+.drawer-foot{margin-top:16px;color:var(--muted);font-size:12px;line-height:1.7}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:40}
+.sheet{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.55)}
+.sheet-card{background:#1c1f24;width:100%;max-width:720px;max-height:88vh;overflow-y:auto;
+  border-radius:18px 18px 0 0;padding:18px}
+.sheet-card h3{margin:0 0 10px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;color:var(--text);padding:10px;font-size:14.5px;font-family:inherit}
+.linkbtn{background:none;border:none;color:var(--accent2);font:inherit;padding:0;cursor:pointer;text-decoration:underline}
+.note{background:rgba(255,179,71,.1);border:1px solid rgba(255,179,71,.4);color:var(--accent2);
+  border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.7;margin:10px 0}
+.toast{position:fixed;bottom:calc(104px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--accent);
+  color:#14161a;font-weight:700;padding:10px 20px;border-radius:999px;z-index:70;font-size:14px}
+/* الأيقونات v3 المعتمدة من يوسف (2026-12-20) — صور PNG بأسلوب A اللامع (icons/) */
+.ic{display:inline-flex;align-items:center;flex-shrink:0;vertical-align:middle}
+.ic svg,.ic img{display:block}
+.ic img{width:21px;height:21px;object-fit:contain}
+.ic-lg svg,.ic-lg img{width:24px;height:24px}
+.list-item .ic{color:var(--accent2)}
+.section-title .ic{color:var(--accent2)}
+.bottomnav button .ic svg,.bottomnav button .ic img{width:22px;height:22px}
+
+/* إصلاح وضوح الأيقونات (طلب يوسف 2026-12-25 بعد تجربة النسخة الأولى): بلاطات كبيرة مدوّرة بدل الصور الصغيرة */
+.list-item .ic img{width:48px;height:48px;border-radius:12px;object-fit:cover;border:1px solid var(--line)}
+.bottomnav button .ic img{width:27px;height:27px;border-radius:8px;object-fit:cover}
+.ic img{width:23px;height:23px}
+.ic-lg svg,.ic-lg img{width:28px;height:28px}
+
+/* تعدد اللغات (2026-12-20): الدرج ينعكس في LTR + زر اللغة وخياراتها */
+[dir="ltr"] .drawer{right:auto;left:0;border-left:0;border-right:1px solid var(--line)}
+.lang-btn{width:auto;min-width:40px;padding:0 10px;font-size:13px;font-weight:800}
+.lang-block{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.lang-title{color:var(--muted);font-size:12.5px;margin-bottom:8px}
+.lang-opts{display:flex;gap:6px;flex-wrap:wrap}
+.lang-opt{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:999px;
+  padding:7px 13px;font-size:13.5px;cursor:pointer;font-family:inherit}
+.lang-opt.active{background:var(--accent);color:#14161a;border-color:var(--accent);font-weight:700}
+.drawer nav button>span{display:inline-flex;align-items:center;gap:9px}
+
+/* أحجام أيقونات v3 داخل العناصر المختلفة */
+.icon-btn{display:inline-flex;align-items:center;justify-content:center}
+.icon-btn .ic svg,.icon-btn .ic img{width:20px;height:20px}
+.btn .ic svg,.btn .ic img{width:18px;height:18px}
+.sheet-card h3 .ic{color:var(--accent2)}
+.sheet-card h3 .ic svg,.sheet-card h3 .ic img{width:20px;height:20px}
+.kv span .ic{color:var(--accent2);margin-inline-end:2px}
+.kv span .ic svg,.kv span .ic img{width:16px;height:16px}
+.muted .ic{color:var(--accent2)}
+.muted .ic svg,.muted .ic img{width:15px;height:15px}
+.bottomnav button .ic svg,.bottomnav button .ic img{width:22px;height:22px}
+
+/* إصلاح وضوح الأيقونات — تجاوز أخير بقصد الترتيب (2026-12-25) */
+.list-item .ic img{width:48px !important;height:48px !important;border-radius:12px;object-fit:cover;border:1px solid var(--line)}
+.bottomnav button .ic img{width:27px !important;height:27px !important;border-radius:8px;object-fit:cover}
+
+/* شبكة أقسام بمربعات كبيرة (طلب يوسف 2026-12-25) */
+.sec-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:8px}
+.sec-tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0;overflow:hidden;text-align:start;cursor:pointer;font-family:inherit;color:var(--text);display:flex;flex-direction:column;width:100%}
+.sec-tile img{width:100%;height:104px;object-fit:cover;display:block}
+.sec-tile .tt{padding:10px 12px 3px;font-weight:700;font-size:15px}
+.sec-tile .ss{padding:0 12px 12px;color:var(--muted);font-size:12px;line-height:1.55}
+
+/* ===== حزمة الاحتراف v1.1.0 (طلب يوسف 2026-12-25: مستوى ينافس الكبار) ===== */
+:root{--radius:16px}
+body{background:radial-gradient(1200px 500px at 50% -80px,#1d2129 0%,var(--bg) 55%)}
+.topbar{background:rgba(20,22,26,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 4px 24px rgba(0,0,0,.35)}
+.brand-name{letter-spacing:.2px}
+.card{box-shadow:0 6px 22px rgba(0,0,0,.28)}
+.btn{transition:transform .08s ease,filter .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-accent{background:linear-gradient(135deg,#ff8a2a,#ff6a00);color:#16181c;box-shadow:0 4px 14px rgba(255,122,26,.35)}
+.list-item{transition:transform .08s ease,border-color .15s ease}
+.list-item:active{transform:scale(.985)}
+main>*{animation:viewIn .28s ease both}
+@keyframes viewIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.section-title{display:flex;align-items:center;gap:9px}
+.section-title::before{content:"";width:4px;height:19px;border-radius:2px;background:linear-gradient(180deg,var(--accent),var(--accent2))}
+.bottomnav{background:rgba(22,24,29,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 -6px 24px rgba(0,0,0,.35)}
+.bottomnav button{position:relative;border-radius:12px;margin:4px 3px;padding:7px 0 8px;transition:background .15s ease}
+.bottomnav button.active{background:rgba(255,122,26,.13)}
+.bottomnav button.active::after{content:"";position:absolute;bottom:3px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.searchbar input{border-radius:999px;padding:11px 16px}
+.searchbar button{border-radius:999px}
+/* شريط القصص */
+.stories{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 12px;scrollbar-width:none}
+.stories::-webkit-scrollbar{display:none}
+.story{background:none;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:70px;font-family:inherit}
+.story-ring{width:64px;height:64px;border-radius:50%;padding:2.5px;background:conic-gradient(from 210deg,#ff7a1a,#ffb347,#ff7a1a);display:block}
+.story-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;border:2.5px solid var(--bg)}
+.story-label{color:var(--text);font-size:11.5px;max-width:74px;text-align:center;line-height:1.35}
+.story:active .story-ring{transform:scale(.94)}
+/* بطاقة منشور بصري */
+.post-card{padding:0;overflow:hidden}
+.post-banner{width:100%;height:auto;aspect-ratio:1024/500;object-fit:cover;display:block}
+.post-pad{padding:13px 14px 14px}
+.feed-head img{border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,conic-gradient(from 210deg,#ff7a1a,#ffb347,#ff7a1a) border-box}
+/* بلاطات الأقسام */
+.sec-tile{box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .08s ease}
+.sec-tile:active{transform:scale(.975)}
+.sec-tile img{height:112px}
+
+/* أقسام أكثر وحجم أصغر (طلب يوسف 2026-12-25: يشوف المستخدم أكثر) */
+.sec-grid{grid-template-columns:1fr 1fr 1fr;gap:10px}
+.sec-tile img{height:74px}
+.sec-tile .tt{padding:8px 9px 2px;font-size:13px;line-height:1.4}
+.sec-tile .ss{padding:0 9px 9px;font-size:10.5px;line-height:1.5}
+
+/* تنزيل الشريط العلوي تحت ساعة الجوال (طلب يوسف 2026-12-25) */
+.topbar{padding-top:max(26px, calc(12px + env(safe-area-inset-top, 0px)))}
+
+/* القائمة الجانبية تنزل تحت شريط حالة الجوال (طلب يوسف 2026-12-25) */
+.drawer{padding-top:max(30px, calc(14px + env(safe-area-inset-top, 0px)))}
+
+/* ===== إضافات 2026-12-26: البطاقة الحكومية + أرقام للبيع + التأمينات (v1.1.10) ===== */
+.gov-card{border:2px solid var(--green);background:rgba(37,211,102,.07)}
+.btn-gov{background:var(--green);color:#0b2e1a}
+.plates-card{border:2px solid var(--accent);background:rgba(255,122,26,.05)}
+.ins-how-card{border:2px solid var(--accent2);background:rgba(255,179,71,.06)}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:11.5px;font-weight:700;line-height:1.6}
+.pill-green{background:var(--green);color:#0b2e1a}
+.pill-accent{background:var(--accent);color:#14161a}
+.pill-warn{background:rgba(255,179,71,.15);color:var(--accent2);border:1px solid var(--accent2)}
+.step-row{display:flex;gap:10px;align-items:flex-start;margin-top:12px}
+.step-row .chip{flex-shrink:0;min-width:26px;text-align:center;font-weight:800}
+
+/* ===== إضافات v1.1.11 (2026-12-26): أنواع الأرقام + زرّا التأمينات + سيارات للبيع ===== */
+.ptype-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media (max-width:560px){.ptype-grid{grid-template-columns:1fr}}
+.ptype{display:flex;gap:10px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px;cursor:pointer;text-align:start;color:var(--text);font-family:inherit;width:100%}
+.ptype img{width:72px;height:46px;object-fit:cover;border-radius:7px;border:1px solid var(--line);flex-shrink:0;background:#fff}
+.ptype.active{border-color:var(--accent);background:rgba(255,122,26,.09)}
+.ptype-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ptype-txt b{font-size:14.5px}
+.ptype-txt .d{color:var(--muted);font-size:11.8px;line-height:1.65}
+.ins-btn{flex:1;justify-content:center}
+.cars-card{border:2px solid var(--accent);background:rgba(255,122,26,.05)}
+.sale-group{border:1px solid var(--line);border-radius:12px;padding:13px;margin-bottom:12px;background:var(--bg2)}
+.sale-group-title{display:flex;gap:9px;align-items:center;font-weight:800;font-size:15px;margin-bottom:11px}
+.sale-group-title .chip{flex-shrink:0;min-width:26px;text-align:center;font-weight:800}
+.price-toggle{display:flex;gap:8px;margin-bottom:12px}
+.price-chip{flex:1;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:10px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit}
+.price-chip.active{background:var(--accent);color:#14161a;border-color:var(--accent)}
+.photo-pick{display:flex;flex-direction:column;align-items:center;gap:4px;border:1.5px dashed var(--line);border-radius:12px;padding:16px 12px;cursor:pointer;text-align:center;background:var(--card);font-size:14px;font-weight:700}
+.sale-thumbs{display:flex;flex-wrap:wrap;gap:9px;margin-top:11px}
+.sale-thumb{position:relative;width:78px;height:78px;flex-shrink:0}
+.sale-thumb img{width:100%;height:100%;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}
+.sale-thumb button{position:absolute;top:-7px;inset-inline-end:-7px;width:23px;height:23px;border-radius:50%;background:#e5484d;color:#fff;border:0;font-size:14px;font-weight:800;cursor:pointer;line-height:1;padding:0;z-index:2}
+.sale-main-badge{position:absolute;bottom:4px;inset-inline-start:4px;background:rgba(0,0,0,.68);color:#fff;font-size:10px;padding:1px 7px;border-radius:999px}
+
+/* ===== إضافات v1.1.11 (2026-12-26): وكالات السيارات ===== */
+.dl-card .btn-row .btn{flex:1;justify-content:center;min-width:140px}
+#dl-search{border-radius:999px;padding:11px 16px}
